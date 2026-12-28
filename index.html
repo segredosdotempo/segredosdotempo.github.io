@@ -8,7 +8,10 @@
 <meta name="description" content="Apoie as histórias animadas de terror e ganhe um apartamento no andar que não existe.">
 <meta property="og:title" content="Tem apartamento vago no 13º andar">
 <meta property="og:description" content="Apoie as histórias animadas de terror do Segredos do Tempo.">
-<meta property="og:image" content="https://segredosdotempo.github.io/img/fachada.jpg">
+<meta property="og:image" content="https://segredosdotempo.github.io/img/previa.jpg">
+<meta property="og:url" content="https://segredosdotempo.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/logo.jpg">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Figtree:wght@400;600;800&display=swap">
 <style>
 :root{color-scheme:dark;--bg:#0c121d;--wall:#141d2b;--ink:#f3ead6;--soft:#b9bdc4;--red:#a5161b;--deep:#4d0c10;--yel:#f2d04f;--brass:#c39a4a}
@@ -30,7 +33,8 @@ header{position:relative;min-height:min(780px,92svh);display:flex;flex-direction
 header .pic{position:absolute;inset:0;background:url(img/fachada.jpg) 50% 24%/cover}
 header .pic::after{content:"";position:absolute;inset:0;background:linear-gradient(#0c121d99,#0c121d00 22%,#0c121d00 42%,#0c121de6 72%,#0c121d)}
 header .in{position:relative;width:100%}
-header .brand{margin-block:0;padding-top:24px;font-weight:800}
+header .brand img{border-radius:50%}
+header .brand{display:flex;align-items:center;gap:12px;margin-block:0;padding-top:24px;font-weight:800}
 .hero{margin-top:auto;padding-bottom:36px}
 .hero p{margin:14px 0 22px;font-size:18px}
 .hero .go{display:flex;flex-wrap:wrap;gap:12px}
@@ -73,7 +77,8 @@ input::placeholder{color:#b98f88}
 #series{background:var(--wall)}
 .eps{display:grid;gap:18px;margin-top:28px}@media(min-width:760px){.eps{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .ep{display:flex;flex-direction:column;border-radius:14px;overflow:hidden;background:var(--bg);text-decoration:none}
-.ep .art{height:250px;background:#222 50% 18%/cover;display:block;width:100%}
+.ep .art{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 58%;display:block}
+@media(max-width:759px){.ep{display:grid;grid-template-columns:42% 1fr}.ep .art{aspect-ratio:9/16;height:100%}.ep h3{font-size:19px}}
 .ep div{padding:18px;display:flex;flex-direction:column;gap:8px;flex:1}.ep p{color:var(--soft);font-size:16px}
 .ep span{margin-top:auto;padding-top:6px;font-weight:800;color:var(--yel);text-decoration:underline;text-underline-offset:4px}
 .ep:hover span{color:#fff}
@@ -87,12 +92,13 @@ footer{border-top:1px solid #263247;padding-block:24px;color:var(--soft);font-si
 @media(max-width:480px){.hero .btn{width:100%}.grid{grid-template-columns:1fr 1fr}.apt{padding:6px 8px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .vis b{margin-left:auto;flex:none}
+@media(max-width:799px){header .pic{background-size:auto 128%;background-position:50% 100%}header .pic::after{background:linear-gradient(#0c121d66,#0c121d00 14%,#0c121d00 22%,#0c121dcc 42%,#0c121d 85%)}}
 </style>
 </head>
 <body>
 <header>
   <div class="pic" role="img" aria-label="Prédio na chuva, com uma silhueta na única janela vermelha"></div>
-  <div class="in brand">Segredos do Tempo</div>
+  <div class="in brand"><img src="img/logo.jpg" alt="" width="48" height="48">Segredos do Tempo</div>
   <div class="in hero">
     <h1>Tem apartamento vago no 13º andar</h1>
     <p>Com um Pix de R$ 13 você vira morador e seu nome entra no interfone do prédio que só tem 12 andares.</p>
@@ -139,14 +145,14 @@ footer{border-top:1px solid #263247;padding-block:24px;color:var(--soft);font-si
   <p style="margin-top:12px;color:var(--soft)">Cada episódio termina numa escolha. Vote nos comentários.</p>
   <div class="eps">
     <a class="ep" href="https://www.instagram.com/reel/Dharf2vs6R8/" target="_blank" rel="noopener">
-      <span class="art" style="background-image:url(img/andar13.jpg);margin:0;padding:0"></span>
+      <img class="art" src="img/capa-13.jpg" alt="Capa de 13º: Dona Celeste sorrindo no corredor" width="720" height="1280" loading="lazy">
       <div><h3>13º: O Andar que Não Existe</h3><p>Ele só foi entregar um pedido às 3h07. Você abriria a porta ou confiaria na Nina?</p><span>Ver episódio 1</span></div></a>
     <a class="ep" href="https://www.instagram.com/reel/DhbSJs9sff2/" target="_blank" rel="noopener">
-      <svg class="art" viewBox="0 0 340 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#27343a" d="M0 0h340v250H0z"/><circle cx="262" cy="56" r="26" fill="#c9c6a4"/><path fill="#1b262b" d="M0 118l40-34 34 26 46-46 52 50 44-28 52 34 72-22v152H0z"/><path fill="#11181c" d="M0 196h340v54H0z"/><path fill="#7d2a22" d="M62 104q4-14 20-14h150q14 0 22 14l22 38q14 4 14 18v42H56v-84z"/><path fill="#5c1c17" d="M56 160h234v42H56z"/><path fill="#0e1518" d="M78 106h54v38H74zM144 106h46v38h-46zM202 106h34l20 38h-54z"/><circle cx="222" cy="128" r="3.5" fill="#fff"/><circle cx="234" cy="128" r="3.5" fill="#fff"/><path fill="#f3dc8a" d="M274 160h16v14h-16z"/><path fill="#f3dc8a" opacity=".25" d="M290 158l50-18v62l-50-26z"/><g fill="#080c0e"><circle cx="104" cy="204" r="22"/><circle cx="240" cy="204" r="22"/></g><g fill="#6d757a"><circle cx="104" cy="204" r="9"/><circle cx="240" cy="204" r="9"/></g></svg>
+      <img class="art" src="img/capa-nao-confie.jpg" alt="Capa de Não Confie: homem com um sorriso largo demais" width="720" height="1280" loading="lazy">
       <div><h3>Não Confie: A Van</h3><p>Um dos dois está mentindo, e o Léo só tem uma chance. Bia, Beto ou ninguém?</p><span>Ver episódio 1</span></div></a>
     <a class="ep" href="https://www.instagram.com/reel/DhdGAbysLCl/" target="_blank" rel="noopener">
-      <svg class="art" viewBox="0 0 340 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#1c2140" d="M0 0h340v250H0z"/><path fill="#12162c" d="M0 80h54v130H0zM290 60h50v150h-50z"/><path fill="#0b0e1d" d="M0 206h340v44H0z"/><path fill="#f6d98a" opacity=".22" d="M112 186L40 250h110zM228 186l72 64H190z"/><rect x="88" y="34" width="164" height="172" rx="16" fill="#2f6f73"/><path fill="#235558" d="M88 150h164v40q0 16-16 16H104q-16 0-16-16z"/><rect x="106" y="44" width="128" height="22" rx="4" fill="#0b0e1d"/><text x="170" y="60" text-anchor="middle" font-family="Figtree,sans-serif" font-weight="800" font-size="13" fill="#ffb743">ÚLTIMA VIAGEM</text><path fill="#f0dfa4" d="M102 76h136v64H102z"/><path fill="#1a1a20" d="M126 140v-22q0-14 12-16a11 11 0 1 1 8 0q12 2 12 16v22z"/><path fill="#235558" d="M167 76h6v64h-6z"/><circle cx="114" cy="176" r="11" fill="#fff0b8"/><circle cx="226" cy="176" r="11" fill="#fff0b8"/><path fill="#070912" d="M100 206h28v14h-28zM212 206h28v14h-28z"/></svg>
-      <div><h3>O Último Ônibus</h3><p>Suspense na última viagem da noite. Qual opção você escolhe, A ou B?</p><span>Ver episódio 1</span></div></a>
+      <img class="art" src="img/capa-onibus.jpg" alt="Capa de O Último Ônibus: monstro na chuva em frente ao ônibus" width="720" height="1280" loading="lazy">
+      <div><h3>O Último Ônibus</h3><p>Não olhe para os bancos de trás. Quando o ônibus parar, feche os olhos.</p><span>Ver episódio 1</span></div></a>
   </div>
 </div></section>
 
@@ -157,7 +163,7 @@ footer{border-top:1px solid #263247;padding-block:24px;color:var(--soft);font-si
 </main>
 <footer><div class="in">Segredos do Tempo. Histórias e personagens originais.</div></footer>
 
-<script src="config.js"></script>
+<script src="config.js?v=2"></script>
 <script src="qrcode.js"></script>
 <script>
 {
@@ -213,7 +219,7 @@ $('copiar').addEventListener('click',async()=>{const c=pix(valor),ok=await copia
   else $('aviso').textContent='Não deu para copiar sozinho. Segure e copie este código: '+c});
 $('dm').href='https://ig.me/m/'+encodeURIComponent(C.instagram);
 $('dm').addEventListener('click',()=>{copia(texto())});
-$('links').innerHTML=[['Instagram','@'+C.instagram,'https://www.instagram.com/'+C.instagram+'/'],['TikTok','Vídeos curtos',C.tiktok],['YouTube','Canal',C.youtube]].filter(l=>l[2]).map(l=>`<a href="${esc(l[2])}" target="_blank" rel="noopener">${l[0]}<small>${esc(l[1])}</small></a>`).join('');
+$('links').innerHTML=[['Instagram','@'+C.instagram,'https://www.instagram.com/'+C.instagram+'/'],['TikTok','@'+C.tiktok,'https://www.tiktok.com/@'+C.tiktok],['YouTube','@'+C.youtube,'https://www.youtube.com/@'+C.youtube]].filter(l=>l[2]).map(l=>`<a href="${esc(l[2])}" target="_blank" rel="noopener">${l[0]}<small>${esc(l[1])}</small></a>`).join('');
 const start=d=>{if(d&&d.valor!=null){valor=d.valor;pago=!!d.pago;$('nome').value=d.nome||'';$('outro').value=d.outro||''}draw()};
 const hot=window.claude?.hot;hot?.snapshot?.(()=>({valor,pago,nome:$('nome').value,outro:$('outro').value}));
 start();hot?.ready?.(start);

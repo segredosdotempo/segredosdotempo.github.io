@@ -9,8 +9,8 @@ const CONFIG = {
 
   // ---- CANAIS ----
   instagram: "segredos.do.tempoo",
-  tiktok: "https://www.tiktok.com/@segredosdotempo.01",
-  youtube: "https://www.youtube.com/channel/UCxzjlkqy-F1NpU5gBkcgXqg",
+  tiktok: "segredosdotempo.01",
+  youtube: "SegredosdoTempo001",
 
   // ---- RECOMPENSAS (cada valor inclui tudo dos valores menores) ----
   valores: [
